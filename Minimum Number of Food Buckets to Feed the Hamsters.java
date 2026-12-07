@@ -16,3 +16,14 @@ class Solution {
                     i += 2; // i + 1 has the bucket; i + 2 cannot be fed by it anyway
                 } else if (i > 0 && hamsters.charAt(i - 1) == '.') {
                     // Fallback: place bucket to the left (i - 1)
+                    buckets++;
+                } else {
+                    // Neither left nor right is available
+                    return -1;
+                }
+            }
+        }
+
+        return buckets;
+    }
+}
